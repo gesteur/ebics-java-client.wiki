@@ -1,5 +1,6 @@
 ## Differences
 
+- Swiss Banks support (camt.053,camt.054, pain.001)
 - Added Support for PKCS11 SmartCards/Smarttokens.
 - key directory can be chosen in configuration file
 
@@ -48,7 +49,7 @@ After this you can send the `HPB` request to fetch the bank parameters.
 
 Then you need to compare the if the bank encryption keys from the `HPB` request match with the keys you see in your documents.
 
-Now the client is ready to use, you can fetch the account data with a `Z53` request
+Now the client is ready to use, you can fetch the account data with a `Z53` request (camt.053)
 
     mvn exec:java  -Dexec.mainClass=org.kopi.ebics.client.EbicsClient -Dexec.args="--z53 -o z53.zip"
 
