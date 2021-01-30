@@ -39,6 +39,9 @@ The letter are in `./client/users/<userId>/letters/`
 
 Print them and send them to your bank. They will then compare the letters with the INI and HIA request you sent and activate your account.
 
+Please note: If you are using PCKS11 mode, you need to issue the `--letters` command after you created the certificates on the Smart Token.
+
+
 After this you can send the `HPB` request to fetch the bank parameters.
 
     mvn exec:java  -Dexec.mainClass=org.kopi.ebics.client.EbicsClient -Dexec.args="--hpb"
