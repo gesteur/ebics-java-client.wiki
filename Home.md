@@ -62,7 +62,7 @@ You can send a payment file with `Pain.001.xml` format
 The Private Keys need to be generated with another tool, not supported through this JAVA code.
 
 Steps to use a Crypto Smarttoken
-Configure ebics.txt with additional parameters, choose your own pkcs11 module, in this case it's configured using openSC
+Configure `ebics.txt` with additional parameters, choose your own pkcs11 module, in this case it's configured using openSC
 
     keyDir=use-hsm
     pkcs11.module.path=name = SmartCard\nlibrary = /usr/lib/opensc-pkcs11.so
@@ -85,7 +85,7 @@ Exit Openssl engine and store back the certificate into the Smartcard
 
     pkcs15-init --store-certificate certA005  -a 01 --id 45 --label userID-A005  
 
-(note that the AUTHID you will find it from the generated key on your Smartcard, you can list all key objects with pkcs15-tool -D)
+(note that the AuthID (e.g. 0.1) can be found from the generated key on your Smartcard, you can list all key objects with pkcs15-tool -D)
 
 Repeat this process for the X002 and E002 keys
 
