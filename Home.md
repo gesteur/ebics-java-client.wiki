@@ -85,7 +85,7 @@ Exit Openssl engine and store back the certificate into the Smartcard
 
     pkcs15-init --store-certificate certA005  -a 01 --id 45 --label userID-A005  
 
-(note that the AuthID (e.g. 0.1) can be found from the generated key on your Smartcard, you can list all key objects with pkcs15-tool -D)
+(note that the AuthID (e.g. 01) can be found from the generated key on your Smartcard, you can list all key objects with pkcs15-tool -D)
 
 Repeat this process for the X002 and E002 keys
 
